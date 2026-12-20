@@ -1,0 +1,6 @@
+# Even-Square Sum, Parity-First Exact
+[![Bounty](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c)
+[![Rank](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c/vansouthrace/even-square-dec20/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c)
+[![Reward](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c/vansouthrace/even-square-dec20/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c)
+
+Reads one line of space-separated integers from stdin and prints the exact sum of squares of the even ones. Parity is decided by each token's last byte (`02468`) before any conversion, so odd integers, even 1000-digit ones, are skipped without paying for a big-int parse, while even tokens go through Python's exact arbitrary-precision `int` and are squared into the total. Empty input and all-odd input both print `0`, negative evens count just like positive ones, and the whole input is read as bytes in one pass so a 5 MB line of 500,000 integers stays comfortably inside the time limit.
